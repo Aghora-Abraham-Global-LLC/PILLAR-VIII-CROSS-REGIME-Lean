@@ -1,0 +1,13 @@
+name = "pillar_viii_cross_regime"
+defaultTargets = ["PillarVIII"]
+
+[[lean_lib]]
+name = "PillarVIII"
+
+[[lean_exe]]
+name = "pillar_viii_audit"
+root = "PillarVIIIAudit"
+supportInterpreter = true
+
+[[lean_lib]]
+name = "PillarVIIIExt"

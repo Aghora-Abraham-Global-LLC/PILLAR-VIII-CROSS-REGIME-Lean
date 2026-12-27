@@ -1,0 +1,14 @@
+name: Lean 4.36.0 Verification
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake build PillarVIII && lake env leanchecker PillarVIII
+      - run: lake build PillarVIIIExt && lake env leanchecker --fresh PillarVIIIExt
+      - run: lake build pillar_viii_audit && lake exe pillar_viii_audit
+      - run: sha256sum -c SHA256SUMS --quiet && echo OK

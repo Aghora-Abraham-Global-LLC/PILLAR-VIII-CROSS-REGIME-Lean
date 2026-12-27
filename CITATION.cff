@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 archive, please cite the monograph and archive."
+title: "Cross-Regime Relativistic Coupling, Chronometric Geodesy, and Quantum-Metrological Limits (v13.10-Quad-Synced) — Lean 4.36.0 Archive"
+version: "13.10.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25576211"
+    description: "Pillar VIII v13.10-Quad-Synced preprint DOI (Live, 2026-12-27)"
+  - type: doi
+    value: "10.5281/zenodo.25685354"
+    description: "Pillar VIII v13.10-Quad-Synced software DOI (Live, 2026-12-27)"

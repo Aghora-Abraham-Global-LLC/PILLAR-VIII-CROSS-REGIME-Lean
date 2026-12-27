@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_PILLAR_VIII_CROSS_REGIME_FAF009011125",
+  "paperId": "pillar-viii-cross-regime",
+  "edition": "v13.10-Quad-Synced",
+  "preprintDoi": "10.5281/zenodo.25576211",
+  "artifactFileName": "PILLAR-VIII-CROSS-REGIME-v13.10-QUAD-SYNCED.tex",
+  "artifactSha256": "72f5f925d78da7fe344791ae32cf6b417e3a33d69f85e55bac50de95e70d9d76",
+  "token": "tmd13-ivc:081f30c45e5d10d2e44e0335c8c1f5ec208efbfd98bef2f7431f42ddec67cef8",
+  "chA_sha256": "e471855be6e75f20d2ce0e21a07e488adf837a74ea71a6538eb6720399d1816f",
+  "h106": "0x0efcbfcbc32079db07674ebf8d6",
+  "chB_f106": "0x0066a244cc80e1e5fd5deafef37",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "1b9a5322cc05a5088e985db225531438a65f56c61d97c91f31dd597e164fb38e",
+  "sealDigestSha256": "faf0090111256703fe3ee4e710093c422727c7ca1496134f1a543bad9bf2cd65",
+  "sealEnvelope": {
+    "artifactSha256": "72f5f925d78da7fe344791ae32cf6b417e3a33d69f85e55bac50de95e70d9d76",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v13.10-Quad-Synced",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "1b9a5322cc05a5088e985db225531438a65f56c61d97c91f31dd597e164fb38e",
+    "paperId": "pillar-viii-cross-regime",
+    "payloadSha256": "e471855be6e75f20d2ce0e21a07e488adf837a74ea71a6538eb6720399d1816f",
+    "preprintDoi": "10.5281/zenodo.25576211",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Cross-Regime Relativistic Coupling, Chronometric Geodesy, and Quantum-Metrological Limits",
+    "token": "tmd13-ivc:081f30c45e5d10d2e44e0335c8c1f5ec208efbfd98bef2f7431f42ddec67cef8"
+  }
+}

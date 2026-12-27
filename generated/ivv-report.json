@@ -1,0 +1,13 @@
+{
+  "pillar": "VIII",
+  "version": "v13.10-Quad-Synced",
+  "tex_sha256": "72f5f925d78da7fe344791ae32cf6b417e3a33d69f85e55bac50de95e70d9d76",
+  "core_sha256": "c0369aaa013e98ff96d5b9a6271ee86be5a53caa469e002c4631037d99383a4e",
+  "ext_sha256": "35aa7ca10600a53c0b7d2f816909f8c712655ca304f5eba73df119f427d65864",
+  "audit_sha256": "854dbac635744e1cab0ca9dc2097374dd228a817dcb513d8e672285e478eff02",
+  "lean_core": 108,
+  "lean_ext": 80,
+  "lean_total": 188,
+  "checks_passed": 67,
+  "status": "PASS"
+}
