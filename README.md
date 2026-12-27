@@ -59,4 +59,4 @@ lake build PillarVIII && lake env leanchecker PillarVIII
 lake build PillarVIIIExt && lake env leanchecker --fresh PillarVIIIExt
 lake build pillar_viii_audit && lake exe pillar_viii_audit
 python3 verify_pillar_viii.py
-sha256sum -c SHA256SUMS --quiet && echo OK
+sha256sum -c SHA256SUMS --quiet && echo OK# PILLAR-VIII-CROSS-REGIME-Lean
